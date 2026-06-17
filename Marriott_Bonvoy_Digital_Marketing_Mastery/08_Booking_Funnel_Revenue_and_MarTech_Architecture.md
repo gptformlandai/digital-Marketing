@@ -1,5 +1,64 @@
 # Booking Funnel, Revenue, and MarTech Architecture
 
+## Technical Pre-Note
+
+This doc is the bridge between marketing and real revenue systems.
+
+For engineers, the booking funnel is a chain of dependencies:
+
+- Landing page
+- Search
+- Availability
+- Rate and offer eligibility
+- Loyalty login/member rates
+- Checkout
+- Payment
+- Confirmation
+- Downstream events to analytics, CRM, CDP, and paid media
+
+When conversion drops, debug both journeys: the user journey and the data journey.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Booking funnel | Path from landing to confirmation | Screens, APIs, event sequence |
+| Drop-off | Users leave at a step | Funnel analytics and errors |
+| Offer | Rate/package/benefit | Pricing, CMS, eligibility |
+| Availability | Whether room can be booked | CRS/inventory service |
+| Rate | Price plus booking rules | Pricing service and display |
+| Checkout friction | Anything blocking booking | UX, forms, payment, auth |
+| Confirmation | Booking becomes real | Source-of-truth event |
+| MarTech | Marketing technology stack | Analytics, CDP, CRM, ads, experiments |
+
+## Marketing Warm-Up
+
+The booking funnel is where marketing promises become revenue.
+
+The marketing idea:
+
+```text
+Attract interest
+  -> reduce friction
+    -> build trust
+      -> make the right offer clear
+        -> complete booking
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Funnel | Step-by-step path to booking |
+| Drop-off | Users leave before the next step |
+| Offer | Rate, package, benefit, or deal |
+| Availability | Whether a room can actually be booked |
+| Rate | Price and rules for a room |
+| Checkout friction | Anything that makes booking harder |
+| Confirmation | Moment booking becomes real |
+
+Marketing method to remember: if ads, SEO, or email promise one thing but the booking funnel shows another, trust and conversion suffer.
+
 ## Core Intuition
 
 Marketing does not end at the landing page. For Marriott Bonvoy, marketing value is realized only when the user can search, find availability, select a rate, complete booking, and return as a loyal guest.
@@ -188,4 +247,3 @@ If asked to design a booking funnel for Marriott:
 6. Add experimentation and personalization carefully.
 7. Send downstream signals to analytics, CDP, CRM, and paid media.
 8. Monitor performance, errors, availability, rate mismatches, and conversion drops.
-

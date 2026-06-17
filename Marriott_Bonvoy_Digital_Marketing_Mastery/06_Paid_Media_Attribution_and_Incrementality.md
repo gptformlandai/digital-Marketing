@@ -1,5 +1,60 @@
 # Paid Media, Attribution, and Incrementality
 
+## Technical Pre-Note
+
+Do not read paid media as "ad buying." Read it as signal engineering.
+
+The technical responsibilities are:
+
+- Preserve campaign and click IDs.
+- Capture conversion events from reliable sources.
+- Send eligible conversions to vendor APIs.
+- Deduplicate browser and server events.
+- Respect consent and suppression.
+- Monitor delivery, match rate, lag, and API errors.
+
+The big mental split: attribution reports who gets credit; incrementality asks whether the booking would have happened anyway.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Paid media | Paid traffic source | Campaign params, landing pages |
+| Impression/click | Ad shown/ad clicked | Ad platform reporting and click IDs |
+| Campaign | Paid initiative | Budget, audience, conversion goal |
+| Audience | Users targeted or excluded | CDP segment and vendor upload |
+| Retargeting | Ads to previous visitors | Behavioral audience and suppression |
+| Attribution | Channel credit | Touchpoint-to-booking joins |
+| Incrementality | Causal marketing lift | Holdouts and lift tests |
+| CAPI | Server conversion API | Backend event delivery to platforms |
+
+## Marketing Warm-Up
+
+Paid media is marketing where the business pays to reach users.
+
+The marketing idea:
+
+```text
+Pay to show message
+  -> user clicks or views
+    -> user may book
+      -> measure whether spend was worth it
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Impression | Ad was shown |
+| Click | User clicked the ad |
+| Campaign | Paid initiative with budget and goal |
+| Audience | Group targeted or excluded |
+| Retargeting | Ads to users who already showed intent |
+| CPA | Cost to get one booking/action |
+| ROAS | Revenue returned per ad dollar |
+
+Marketing method to remember: paid media is only good if it creates incremental profitable action. A campaign can look good in attribution while still wasting money.
+
 ## Core Intuition
 
 Paid media is controlled demand generation. The engineering job is to make ad signals accurate, privacy-safe, and useful enough for platforms and humans to optimize spend.
@@ -181,4 +236,3 @@ If asked to design paid media measurement:
 5. Sync audiences only when eligible and privacy-safe.
 6. Build dashboards for CPA, ROAS, match rate, and data quality.
 7. Validate budget decisions with incrementality tests, not attribution alone.
-

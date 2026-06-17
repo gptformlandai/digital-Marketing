@@ -1,5 +1,63 @@
 # Loyalty, Lifecycle, and CRM
 
+## Technical Pre-Note
+
+Read loyalty as identity plus lifecycle state.
+
+Bonvoy is not only points. For engineering, it is a graph of:
+
+- Member profile
+- Login/account identity
+- Tier and benefits
+- Points balance
+- Booking and stay history
+- Preferences
+- CRM engagement
+- Segments and suppression rules
+
+Before reading lifecycle sections, ask: "What event moves the user to the next state, and what systems need to know?"
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Loyalty | Ongoing customer relationship | Member profile, tier, points |
+| Lifecycle | Customer stages over time | State transitions and CRM journeys |
+| Activation | First valuable action after signup | Signup-to-booking events |
+| Retention | Keeping users active | Repeat booking cohorts |
+| Churn | User becomes inactive | Inactivity segments |
+| Winback | Bring inactive users back | CRM and paid audiences |
+| CRM journey | Automated message flow | Triggers, suppression, frequency caps |
+| Offer eligibility | Who can receive/book offer | Rules service and profile data |
+
+## Marketing Warm-Up
+
+Loyalty marketing is about turning one transaction into an ongoing relationship.
+
+The marketing idea:
+
+```text
+Guest books once
+  -> joins or uses Bonvoy
+    -> receives value
+      -> comes back
+        -> becomes more valuable over time
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Lifecycle | Customer journey over time |
+| Activation | First valuable action after signup |
+| Engagement | User interacts with Marriott/Bonvoy |
+| Retention | User keeps coming back |
+| Churn | User becomes inactive |
+| Winback | Bring inactive user back |
+| CRM journey | Automated email/push/message flow |
+
+Marketing method to remember: loyalty success is not just signups. It is activation, repeat booking, direct channel usage, and long-term value.
+
 ## Core Intuition
 
 Bonvoy is not just a rewards program. It is a first-party demand engine.
@@ -175,4 +233,3 @@ If asked how Bonvoy changes digital marketing architecture:
 5. Suppress ineligible or already-converted users.
 6. Measure enrollment, activation, repeat booking, direct booking, and CLV.
 7. Use experiments and holdouts to prove lifecycle campaigns are incremental.
-

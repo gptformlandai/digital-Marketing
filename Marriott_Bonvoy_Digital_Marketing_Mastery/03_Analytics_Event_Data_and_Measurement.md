@@ -1,5 +1,58 @@
 # Analytics, Event Data, and Measurement
 
+## Technical Pre-Note
+
+Think of analytics as production telemetry for business behavior.
+
+The engineering objects are familiar:
+
+- Event names are API contracts.
+- Event fields are schemas.
+- Booking IDs are deduplication keys.
+- Dashboards are derived views, not source of truth.
+- Broken tracking is a production incident because it can misguide spend and strategy.
+
+Before reading each analytics section, ask: "Where is this event created, validated, transported, stored, joined, and consumed?"
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Event | Recorded user action | Data layer, collector, schema |
+| Conversion | Important action | Booking/signup event and KPI |
+| Funnel | Ordered journey steps | Event sequence and drop-off analysis |
+| Session | One visit | Analytics identity and time windows |
+| Segment | User group | Query/filter dimensions |
+| Attribution | Credit for conversion | Touchpoint and conversion joins |
+| Data layer | Tracking contract | Frontend-to-analytics interface |
+| Dashboard | Business view of metrics | Warehouse/model output |
+
+## Marketing Warm-Up
+
+Analytics is how marketing learns what happened.
+
+The marketing idea:
+
+```text
+We showed something
+  -> user did or did not act
+    -> we measure the action
+      -> we decide what to improve
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Event | A user action we record |
+| Conversion | The important action, usually booking |
+| Funnel | Steps leading to conversion |
+| Segment | A group of users to compare |
+| Attribution | Credit assigned to touchpoints |
+| Cohort | Users grouped by time or behavior |
+
+Marketing method to remember: measurement is not just counting. It is comparing behavior across channels, users, pages, and time so teams can make better decisions.
+
 ## Core Intuition
 
 Marketing without measurement is guessing. Analytics is the system that turns user behavior into trustworthy business signals.
@@ -200,4 +253,3 @@ If asked to design marketing analytics:
 6. Enforce consent, privacy, schema validation, and deduplication.
 7. Expose data to dashboards, CDP, paid media, and experimentation systems.
 8. Add monitoring for event drops, spikes, and missing fields.
-

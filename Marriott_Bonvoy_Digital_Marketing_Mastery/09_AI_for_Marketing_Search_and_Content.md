@@ -1,5 +1,59 @@
 # AI for Marketing, Search, and Content
 
+## Technical Pre-Note
+
+Read AI marketing as production AI, not demo AI.
+
+Your technical concerns are:
+
+- What trusted data grounds the answer or content?
+- How are retrieval, ranking, generation, and evaluation connected?
+- What can the model safely say or not say?
+- What happens when confidence is low?
+- How do we measure business impact?
+- How do we prevent bad content from reaching public pages?
+
+For Marriott, AI mistakes can become trust, brand, legal, SEO, or booking issues. Treat AI outputs as production artifacts.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Copy | Marketing text | Generated descriptions, ads, emails |
+| Creative | Content variant shown to user | CMS/ad asset/experiment variant |
+| Content generation | Producing text at scale | Prompting, QA, publishing workflow |
+| Intent | What user wants | Search/recommendation input |
+| Recommendation | Suggested hotel/offer/content | Ranking model and decision API |
+| Brand voice | Consistent company tone | Prompt rules and review |
+| RAG | Generate from retrieved facts | Retrieval, grounding, citations |
+| AI evaluation | Quality checks | Test sets, monitoring, human review |
+
+## Marketing Warm-Up
+
+AI in marketing is usually about scale, relevance, and speed.
+
+The marketing idea:
+
+```text
+Create or choose better content faster
+  -> match user intent better
+    -> improve discovery, confidence, or conversion
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Copy | Marketing text |
+| Creative | Text, image, layout, or ad variant |
+| Content | Page text, hotel descriptions, FAQs, guides |
+| Intent | What the user is trying to accomplish |
+| Recommendation | Suggested hotel, offer, or content |
+| Brand voice | Consistent way the company communicates |
+| Quality assurance | Checks before content goes live |
+
+Marketing method to remember: AI should not be used because it is exciting. It should help users choose, book, understand, or return while protecting accuracy and brand trust.
+
 ## Core Intuition
 
 AI is valuable in digital marketing when it improves relevance, scale, speed, or decision quality without damaging trust.
@@ -179,4 +233,3 @@ If asked how you would use AI in Marriott digital marketing:
 5. Use human review for high-impact or public content.
 6. Measure with experiments and business KPIs, not novelty.
 7. Add monitoring for hallucination, latency, conversion, and user feedback.
-

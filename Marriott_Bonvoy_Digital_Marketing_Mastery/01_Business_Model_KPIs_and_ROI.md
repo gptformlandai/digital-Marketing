@@ -1,5 +1,55 @@
 # Business Model, KPIs, and ROI
 
+## Technical Pre-Note
+
+Read this doc as the "why should engineering care?" layer.
+
+For every KPI, train yourself to ask:
+
+- Which user action changes this metric?
+- Which system captures that action?
+- Which service or page can improve it?
+- How would we know the change was real?
+- What is the margin impact, not just the traffic impact?
+
+The main technical habit: never describe an engineering improvement only as a technical win. Translate it into direct booking, conversion, measurement quality, loyalty value, or acquisition efficiency.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Demand | People who may book a hotel | Traffic, search volume, campaign reach |
+| Direct booking | Owned-channel booking | Web/app funnel and booking events |
+| OTA mix | Share of bookings from OTAs | Channel attribution and margin analysis |
+| CPA | Cost to get one booking/customer | Paid media and conversion tracking |
+| ROAS | Revenue per ad dollar | Campaign measurement and CAPI quality |
+| CLV/LTV | Long-term customer value | Loyalty, CRM, repeat bookings |
+| RevPAR/ADR | Hotel revenue and rate metrics | Revenue reporting and market performance |
+| ROI | Return from investment | Prioritization of engineering work |
+
+## Marketing Warm-Up
+
+Before the business metrics, understand the marketing goal:
+
+```text
+Find the right guest
+  -> bring them to Marriott-owned channels
+    -> help them book
+      -> make them more likely to return
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Demand | People who want or may want a hotel |
+| Acquisition | Getting those people to Marriott |
+| Margin | Money kept after costs and commissions |
+| Retention | Getting customers to come back |
+| Channel mix | Split of bookings across direct, OTA, ads, email, app |
+
+When reading KPIs, do not treat them as finance vocabulary. Treat them as scoreboards for how well the user journey and marketing systems are working.
+
 ## Core Intuition
 
 For Marriott Bonvoy, digital marketing is not just about traffic. It is about profitable demand.
@@ -170,4 +220,3 @@ Senior leaders do not fund technology because it is interesting. They fund it wh
 ## Executive Summary To Memorize
 
 Marriott Bonvoy digital marketing engineering is about shifting demand into owned channels, measuring it accurately, converting it efficiently, and turning guests into loyal repeat customers.
-

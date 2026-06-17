@@ -1,5 +1,61 @@
 # Privacy, Consent, Identity, and CDP
 
+## Technical Pre-Note
+
+Read this as distributed systems plus rules about allowed data use.
+
+The hard part is not only collecting consent. The hard part is carrying consent through every downstream system:
+
+- Browser/app collection
+- Event pipeline
+- Warehouse
+- CDP profile
+- CRM journey
+- Paid media audience
+- Personalization decision
+- Deletion or opt-out workflow
+
+Your engineer question should be: "Can this data be used for this purpose, in this region, for this user, at this time?"
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| Consent | Permission to use data | CMP state and event fields |
+| Purpose | Reason data is used | Analytics, ads, personalization flags |
+| First-party data | Data from owned channels | Web/app, Bonvoy, booking systems |
+| Identity resolution | Connecting user signals | Anonymous ID, login ID, loyalty ID |
+| CDP | Unified customer profile platform | Profile, segments, activations |
+| Audience sync | Send eligible users to platforms | Hashed identifiers and vendor APIs |
+| Suppression | Exclude users from messages/ads | Segment rules and freshness |
+| Clean room | Privacy-safe partner analysis | Controlled matching and measurement |
+
+## Marketing Warm-Up
+
+Modern marketing works better when the business recognizes the customer, but recognition requires permission and trust.
+
+The marketing idea:
+
+```text
+Known customer
+  -> more relevant message
+    -> better experience
+      -> higher chance of booking or returning
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| First-party data | Data Marriott gets directly from its own users |
+| Consent | Permission to collect or use data |
+| Purpose | Reason for using data, like analytics or advertising |
+| Profile | Combined view of a user/member |
+| Segment | Group built from profile or behavior |
+| Activation | Sending a segment to email, web, app, or ads |
+
+Marketing method to remember: personalization and targeting should be permission-based. Good marketing does not just ask "can we track this?" It asks "are we allowed to use this data for this purpose?"
+
 ## Core Intuition
 
 Modern marketing depends on recognizing users, but privacy rules control when and how that recognition is allowed.
@@ -183,4 +239,3 @@ If asked how to design privacy-safe personalization:
 5. Activate only eligible users to personalization, email, push, or ads.
 6. Add suppression, deletion, retention, and audit workflows.
 7. Monitor for data leakage and vendor payload violations.
-

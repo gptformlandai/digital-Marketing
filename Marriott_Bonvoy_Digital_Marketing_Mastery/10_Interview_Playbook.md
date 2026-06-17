@@ -1,5 +1,50 @@
 # Interview Playbook
 
+## Technical Pre-Note
+
+Use this doc to practice translation.
+
+A strong answer should move smoothly through four layers:
+
+```text
+Business problem
+  -> user journey
+    -> system/data design
+      -> metric, risk, and trade-off
+```
+
+If you sound only technical, you may miss the business goal. If you sound only business-focused, you may miss the engineering depth. The winning pattern is to connect both in every answer.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | How To Use It In Answers |
+|---|---|---|
+| Acquisition | Bringing users in | Discuss SEO, paid, email, app |
+| Conversion | Desired user action | Tie to booking/signup metrics |
+| Retention | Users return later | Tie to Bonvoy and CRM |
+| ROAS/CPA | Paid media efficiency | Mention conversion signal quality |
+| Personalization | Relevant experience | Mention consent and measurement |
+| Attribution | Credit assignment | Contrast with incrementality |
+| Incrementality | Causal lift | Mention holdouts/lift tests |
+| Guardrails | Safety metrics | Revenue, privacy, performance, errors |
+
+## Marketing Warm-Up
+
+Interviewers may use marketing language to test whether you can translate business goals into engineering systems.
+
+Quick decoder:
+
+| If They Say | They Usually Mean |
+|---|---|
+| Improve acquisition | Bring more qualified users in |
+| Improve conversion | More users complete the desired action |
+| Improve retention | More users return later |
+| Improve ROAS | Paid media should generate more revenue per dollar |
+| Improve personalization | Show more relevant experiences to the right users |
+| Improve measurement | Make data trustworthy enough for decisions |
+
+Method to remember: always answer with business goal, user journey, system design, measurement, and trade-offs.
+
 ## The Core Story
 
 Use this as your default framing:
@@ -192,4 +237,3 @@ AI scales relevance.
 ## Best Closing Line
 
 > I would prioritize the projects that increase profitable direct bookings, improve measurement trust, and grow Bonvoy lifetime value while staying privacy-safe and operationally reliable.
-

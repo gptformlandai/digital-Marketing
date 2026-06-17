@@ -1,5 +1,49 @@
 # Scenario-Based Mastery Drills
 
+## Technical Pre-Note
+
+Use each scenario as a debugging simulation.
+
+For every scenario, force yourself to separate:
+
+- Real user behavior vs broken measurement
+- Acquisition issue vs conversion issue
+- Frontend issue vs backend issue
+- Source-of-truth data vs dashboard data
+- Temporary mitigation vs permanent fix
+- Business impact vs technical symptom
+
+The goal is not to memorize answers. The goal is to build a diagnostic reflex.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Scenario Use |
+|---|---|---|
+| OTA mix | Share of bookings through OTAs | Margin and direct booking diagnosis |
+| Organic traffic | Free search visits | SEO and tracking diagnosis |
+| ROAS | Revenue per ad dollar | Paid media quality diagnosis |
+| Retargeting | Ads to prior visitors | Incrementality and waste diagnosis |
+| Funnel drop-off | Users leaving before booking | UX, performance, checkout diagnosis |
+| Enrollment | Joining Bonvoy | Loyalty activation diagnosis |
+| Suppression | Excluding users from messages/ads | CRM and audience freshness diagnosis |
+| Source of truth | Most reliable business record | Analytics vs finance reconciliation |
+
+## Marketing Warm-Up
+
+Most scenarios start with a marketing symptom, not a technical stack trace.
+
+Quick decoder:
+
+| Symptom | Marketing Meaning | Technical Angle |
+|---|---|---|
+| OTA mix up | More bookings through costly third parties | SEO, paid search, direct funnel, loyalty |
+| ROAS down | Ads appear less efficient | CAPI, attribution, landing pages, audiences |
+| Conversion down | Users are not completing action | Performance, UX, rates, checkout, errors |
+| Enrollment up, repeat flat | Signups are not becoming loyalty value | Activation, CRM, lifecycle, cohorts |
+| Organic traffic down | Search visibility or tracking changed | SEO template, indexation, analytics |
+
+Method to remember: translate the symptom before debugging. Marketing symptoms often have both a user-behavior path and a data-quality path.
+
 This doc stresses the concepts that separate beginner knowledge from real technical judgment.
 
 Use it like interview practice and production debugging practice. Each scenario gives you the business signal, what it probably means, what to inspect, and how to answer like a senior engineer.
@@ -584,4 +628,3 @@ For almost every scenario, answer in this structure:
 | Vendor tag request | Consent, performance, security, data minimization |
 | International issue | `hreflang`, canonicals, localization |
 | Finance disagrees | Source-of-truth reconciliation |
-

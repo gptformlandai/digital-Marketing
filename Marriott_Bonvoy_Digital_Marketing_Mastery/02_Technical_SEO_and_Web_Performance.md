@@ -1,5 +1,59 @@
 # Technical SEO and Web Performance
 
+## Technical Pre-Note
+
+This is the most naturally engineering-heavy marketing topic.
+
+Before reading deeply, map SEO to things you already know:
+
+- Crawlers are automated clients reading your HTML.
+- Indexing depends on status codes, metadata, links, rendering, and directives.
+- Rankings can be affected by content quality, speed, structure, and trust signals.
+- Large-site SEO problems are often template, routing, caching, and data problems.
+- Core Web Vitals are production performance metrics, not marketing fluff.
+
+Your engineer instinct should be: "Can a bot and a mobile user both load, understand, and act on this page quickly?"
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| SEO | Getting organic search visibility | HTML, routing, metadata, performance |
+| Search intent | What user wants from query | Page content and landing page match |
+| Keyword | Search phrase | Content targeting and reporting |
+| SERP | Search results page | Title, meta, schema influence click behavior |
+| Organic CTR | Click rate from search result | Metadata and rich result quality |
+| Crawl/index/rank | Search engine discovery path | Status codes, SSR, links, directives |
+| Schema markup | Machine-readable page meaning | JSON-LD in page template |
+| Core Web Vitals | Google/user experience metrics | LCP, INP, CLS performance work |
+
+## Marketing Warm-Up
+
+SEO is marketing through discoverability.
+
+The marketing idea is simple:
+
+```text
+User has intent
+  -> searches Google
+    -> sees Marriott result
+      -> clicks
+        -> books directly
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Search intent | What the user really wants |
+| Keyword | Words the user types |
+| SERP | Google results page |
+| Organic traffic | Free search traffic |
+| CTR | Percent who click after seeing the result |
+| Rich result | Enhanced Google result with ratings, price, FAQ, etc. |
+
+Marketing method to remember: SEO is not only "rank for keywords." It is matching user intent with a useful, trustworthy, fast, crawlable page.
+
 ## Core Intuition
 
 SEO is how search engines discover, understand, trust, and rank your pages.
@@ -207,4 +261,3 @@ If asked how to improve SEO for Marriott:
 5. Improve Core Web Vitals by template.
 6. Validate international SEO with `hreflang` and localized content.
 7. Measure impact through rankings, organic sessions, CTR, direct bookings, and revenue.
-

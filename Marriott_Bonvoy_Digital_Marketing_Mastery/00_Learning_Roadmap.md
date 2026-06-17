@@ -1,5 +1,40 @@
 # Learning Roadmap
 
+## Technical Pre-Note
+
+Use this roadmap as a dependency graph.
+
+Do not try to learn every marketing term equally. For a technical person, the order matters:
+
+```text
+Business model
+  -> funnel
+    -> measurement
+      -> privacy and identity
+        -> optimization systems
+          -> production debugging
+```
+
+When a topic feels abstract, attach it to one of five engineering objects:
+
+- Page or app screen
+- Event or schema
+- API or service
+- Data pipeline or dashboard
+- Experiment, feature flag, or incident
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Why It Appears Here |
+|---|---|---|
+| Acquisition | Bringing users in | First stage of digital marketing |
+| Measurement | Proving what happened | Needed before optimization |
+| Privacy | Rules for using data | Applies across all marketing systems |
+| Personalization | Tailoring experience | Advanced use of identity and intent |
+| Lifecycle | Customer journey over time | Bonvoy repeat-value engine |
+| Incrementality | Proving causal value | Pro-level marketing measurement |
+| Roadmap | Learning sequence | Prevents learning topics out of order |
+
 ## Goal
 
 Build technical mastery of digital marketing for a Marriott Bonvoy-like business across acquisition, measurement, privacy, personalization, loyalty, booking, and AI.
@@ -9,6 +44,33 @@ The north star is simple:
 ```text
 More profitable direct bookings with trustworthy measurement and better guest lifetime value.
 ```
+
+## Level 0: Absolute Beginner
+
+Target outcome: You understand the business story before learning the tools.
+
+If marketing is new to you, read [Start Here If You Are New To Marketing](./00_Start_Here_Absolute_Beginner.md) before continuing.
+
+Keep [Marketing Terms and Methods Cheat Sheet](./00A_Marketing_Terms_and_Methods_Cheat_Sheet.md) open while reading the rest of the pack. It is your quick decoder for channel, funnel, attribution, paid media, lifecycle, privacy, and experimentation terms.
+
+### What To Understand First
+
+| Idea | Plain Meaning |
+|---|---|
+| Direct booking | Marriott-owned web/app booking, usually better margin |
+| OTA | Third-party travel site that may charge commission |
+| Funnel | The path from visitor to booking |
+| Conversion | The action the business wants, usually booking |
+| Event | A tracked user action |
+| Loyalty | Bonvoy relationship that creates repeat value |
+
+### Level 0 Milestones
+
+- Explain why direct booking matters.
+- Draw the booking funnel from landing page to confirmation.
+- Explain what an analytics event is.
+- Explain why Bonvoy is more than points.
+- Explain why privacy and consent matter.
 
 ## Level 1: Starter
 
@@ -125,4 +187,3 @@ And translate it into a technical investigation:
 - Do experiments show funnel friction?
 
 That translation skill is the real superpower.
-

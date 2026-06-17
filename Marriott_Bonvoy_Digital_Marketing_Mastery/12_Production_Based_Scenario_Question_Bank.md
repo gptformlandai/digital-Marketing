@@ -1,5 +1,51 @@
 # Production-Based Scenario Question Bank
 
+## Technical Pre-Note
+
+Read these questions like on-call drills.
+
+Your production instincts should be:
+
+- Protect revenue first.
+- Protect guest trust and privacy always.
+- Confirm source of truth before trusting dashboards.
+- Segment impact before guessing root cause.
+- Look for recent changes.
+- Mitigate quickly when blast radius is high.
+- Add prevention after root cause.
+
+Good production answers are calm, scoped, measurable, and reversible.
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Production Risk |
+|---|---|---|
+| Booking event | Recorded booking action | Revenue reporting and CAPI |
+| Campaign | Marketing push with budget/goal | Bad links or tracking waste spend |
+| Pixel/CAPI | Browser/server conversion signals | Paid optimization can break |
+| CMP/consent | Permission control | Illegal or missing tracking |
+| Suppression | Excluding users | Wrong messages or wasted ads |
+| Deep link | App link to specific screen | Campaign routing failure |
+| Feed | Data sent to external platform | Rate mismatch or bad ads |
+| Backfill | Repair missing data later | Measurement recovery |
+
+## Marketing Warm-Up
+
+Production marketing incidents are dangerous because they can affect both revenue and decision-making.
+
+Quick decoder:
+
+| Incident Type | Marketing Risk | Technical Risk |
+|---|---|---|
+| Tracking broken | Teams make wrong decisions | Event loss, schema break, pipeline lag |
+| Paid conversion loss | Ad platforms optimize poorly | Pixel/CAPI failure, click ID loss |
+| SEO directive bug | Pages disappear from search | Robots, canonical, rendering, sitemap |
+| CRM suppression failure | Users receive wrong messages | Stale segments, delayed events |
+| Rate mismatch | User loses trust | Cache, feed, eligibility, CRS mismatch |
+| AI wrong answer | Brand and guest trust damage | Retrieval, grounding, evaluation failure |
+
+Method to remember: marketing incidents often require two recoveries: restore the user/business flow and repair or backfill the measurement flow.
+
 This doc is for production-style interview practice and real-world debugging drills.
 
 Use it to practice answering:
@@ -710,4 +756,3 @@ I would stop or restrict the unsafe output path, verify the source data and retr
 ## Final Production Mindset
 
 In production, the best engineer is not the person who knows the most terms. It is the person who can protect revenue, guest trust, privacy, and measurement quality under pressure.
-

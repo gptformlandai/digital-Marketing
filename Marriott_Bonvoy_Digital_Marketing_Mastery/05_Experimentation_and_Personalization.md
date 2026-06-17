@@ -1,5 +1,59 @@
 # Experimentation and Personalization
 
+## Technical Pre-Note
+
+This topic is feature flags plus statistics plus user experience safety.
+
+As an engineer, focus on the mechanics:
+
+- Who is eligible?
+- How is the user assigned?
+- Is assignment stable across the journey?
+- Was exposure logged only when the user actually saw the variant?
+- Are outcomes joined correctly?
+- Are guardrails protecting revenue, performance, and errors?
+
+For personalization, always add two questions: "Do we have permission to use this data?" and "What is the fallback when the decision service is slow or uncertain?"
+
+## Marketing Terms And Methods Used In This Doc
+
+| Term Or Method | Plain Meaning | Technical Connection |
+|---|---|---|
+| A/B test | Compare current vs new experience | Assignment, exposure, metrics |
+| Hypothesis | Expected behavior change | Experiment design |
+| Control/variant | Old vs new experience | Feature flag variants |
+| Lift | Improvement over baseline | Metric computation |
+| Guardrail metric | Must-not-break metric | Revenue, errors, CWV, cancellation |
+| Segment | Target user group | Eligibility and profile rules |
+| Personalization | Tailored experience | Decisioning service and fallback |
+| Offer/creative | Message or deal shown | CMS, rules, experiments |
+
+## Marketing Warm-Up
+
+Experimentation and personalization are marketing methods for improving relevance.
+
+The marketing idea:
+
+```text
+Different users may respond differently
+  -> test or tailor the experience
+    -> measure whether behavior improves
+```
+
+Helpful terms:
+
+| Term | Plain Meaning |
+|---|---|
+| Hypothesis | What we believe will improve behavior |
+| Offer | Deal, benefit, or reason to act |
+| Creative | Text, image, layout, or message shown to user |
+| Segment | User group selected for an experience |
+| Control | Current experience |
+| Variant | New experience |
+| Lift | Improvement compared with baseline |
+
+Marketing method to remember: an A/B test is not "trying random UI changes." It is a controlled way to prove whether a marketing or product idea actually changes user behavior.
+
 ## Core Intuition
 
 Experimentation answers: "Did this change cause better outcomes?"
@@ -209,4 +263,3 @@ If asked to design personalization for Marriott:
 5. Log exposure and outcome events.
 6. Measure with holdouts or experiments.
 7. Add fallbacks for missing profiles, slow services, or privacy opt-outs.
-
